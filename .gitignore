@@ -1,0 +1,25 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Credentials and Secrets
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Local or Private Docs
+private/
+*.local.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Editor Configurations
+.vscode/
